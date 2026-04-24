@@ -1,0 +1,613 @@
+body {
+  font-family: Arial;
+  background: #f1f5f9;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #2563eb;
+  color: white;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  margin: 40px auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #1e40af;
+}
+.hero {
+  height: 100vh;
+
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #4facfe);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  position: relative;
+  overflow: hidden;
+}
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.5;
+}
+
+.hero::before {
+  background: #00c853;
+  top: -100px;
+  left: -100px;
+}
+
+.hero::after {
+  background: #2979ff;
+  bottom: -100px;
+  right: -100px;
+}
+.hero::before {
+  animation: move1 8s infinite alternate;
+}
+
+.hero::after {
+  animation: move2 10s infinite alternate;
+}
+
+@keyframes move1 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(100px, 100px); }
+}
+
+@keyframes move2 {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-100px, -100px); }
+}
+.hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 20px;
+  margin-top: 10px;
+  opacity: 0.85;
+}
+.hero h1 {
+  text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.cta-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-3px);
+}
+.cta-btn {
+  background: linear-gradient(45deg, #00c853, #69f0ae);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  transform: scale(1.1);
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+}
+.hero-buttons {
+  margin-top: 25px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+}
+.title {
+  font-size: 55px;
+  font-weight: bold;
+  animation: slideDown 1s ease;
+}
+
+.tagline {
+  font-size: 18px;
+  margin: 15px;
+}
+
+.statue {
+  width: 180px;
+  margin: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: white;
+  color: #2563eb;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #e0f2fe;
+}
+
+/* Animations */
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+@keyframes slideDown {
+  from {transform: translateY(-50px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-15px);}
+  100% {transform: translateY(0);}
+}
+.home {
+  text-align: center;
+  padding: 50px;
+}
+
+.home button {
+  margin: 10px;
+}
+
+.hidden {
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+  transition: 0.5s;
+}
+
+#uploadSection {
+  transition: 0.5s;
+  padding: 20px;
+}
+
+.footer {
+  margin-top: 50px;
+  padding: 20px;
+  background: #2563eb;
+  color: white;
+  text-align: center;
+}
+
+/* Smooth scroll feel */
+html {
+  scroll-behavior: smooth;
+}
+.home button {
+  transition: 0.3s;
+}
+
+.home button:hover {
+  transform: scale(1.1);
+}
+.hero2 {
+  height: 80vh;
+  background: url('education-bg.jpg') no-repeat center/cover;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+}
+
+/* Dark overlay for readability */
+.hero2::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero2 * {
+  position: relative;
+}
+
+/* Stylish heading */
+.welcome-text {
+  font-size: 40px;
+  animation: fadeUp 1s ease;
+}
+
+.welcome-text span {
+  color: #60a5fa;
+}
+
+.sub-text {
+  margin: 10px;
+  font-size: 18px;
+}
+
+/* Buttons */
+.buttons button {
+  margin: 10px;
+  padding: 12px 18px;
+  border-radius: 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+  background: #1e40af;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+}
+
+.nav-links button {
+  margin-left: 10px;
+  background: white;
+  color: #2563eb;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.navbar input {
+  padding: 6px;
+  border-radius: 10px;
+  border: none;
+  width: 200px;
+}
+/* Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0f2fe, #f0f9ff);
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e3a8a;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.nav-links button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: white;
+  color: #1e3a8a;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  transform: scale(1.1);
+  background: #60a5fa;
+  color: white;
+}
+
+.upload-btn {
+  background: #22c55e !important;
+  color: white !important;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero span {
+  color: #2563eb;
+}
+
+/* Cards */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Buttons inside card */
+.card button, .card a {
+  display: inline-block;
+  margin: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.card button:hover, .card a:hover {
+  background: #1e40af;
+}
+
+/* Upload section */
+#uploadSection {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 12px;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+* {
+  transition: all 0.3s ease;
+}
+body {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.card {
+  transform: scale(1);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+button:active {
+  transform: scale(0.9);
+}
+.hero h1 {
+  animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+#uploadSection {
+  animation: fadeIn 0.5s ease;
+}
+.nav-links button:hover {
+  box-shadow: 0 0 10px #60a5fa;
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #e0f2fe;
+  margin-top: 10px;
+}
+.hero {
+  position: relative;
+  padding: 80px 20px;
+  text-align: center;
+
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("image.png");
+
+  background-size: cover;
+  background-position: center;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.navbar input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  width: 220px;
+}
+
+.navbar button {
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+.cta-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #22c55e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background: #16a34a;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.cta-btn {
+  background: #00c853;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #00c853;
+}
+
+.tagline {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+/* Search container */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  width: fit-content;
+}
+
+/* Input */
+.search-container input {
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  border-radius: 25px 0 0 25px;
+  width: 250px;
+}
+
+/* Button */
+.search-container button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 0 25px 25px 0;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hover */
+.search-container button:hover {
+  background: #1e40af;
+}
+/* Grid layout */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Container center */
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
